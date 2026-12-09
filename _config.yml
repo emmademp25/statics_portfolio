@@ -12,10 +12,11 @@ name               : Emma Dempsey
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
 description              : "biomedical engineering student at Cornell."
+baseurl: /statics_portfolio
 
 # Theme and Style
 theme: jekyll-theme-minimal
-color_scheme: light # light/default, dark, aqua, or desert
+color_scheme: aqua # light/default, dark, aqua, or desert
 
 sass:
   style: compressed
